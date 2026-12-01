@@ -1,6 +1,6 @@
 cask "choix" do
-  version "2.2.1"
-  sha256 "6f0ea94b9a5e08cc30bed360124681887c9bb0141905e4f1bd87be86f5bff30a"
+  version "2.3.0"
+  sha256 "123600154e2b733a92152936b8dc4005a16c30b90f0eaba03fce7366a8859a86"
 
   url "https://github.com/volodymyrsmirnov/choix/releases/download/v#{version}/Choix-#{version}-arm64.dmg"
   name "Choix"
